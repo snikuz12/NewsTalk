@@ -24,7 +24,7 @@ public class OpenAIService {
     @Value("${openai.api.key}")
     private String apiKey;
 
-    @Value("${openai.api.url}")
+    @Value("${openai.api.base-url}")
     private String apiUrl;
 
     private final RestTemplate restTemplate = new RestTemplate();
